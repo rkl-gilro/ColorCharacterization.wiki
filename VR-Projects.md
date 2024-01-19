@@ -1,4 +1,4 @@
-Here are the links to VR projects in Unreal and Unity for colorimetric characterization and HMD centering.
+Here are the links (Dropbox zip files) to VR projects in Unreal and Unity for colorimetric characterization and HMD centering.
 
 # Centering HMD using Unreal Engine
 
