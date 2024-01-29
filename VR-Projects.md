@@ -2,7 +2,15 @@ Here are the links (Dropbox zip files) to VR projects in Unreal and Unity for co
 
 # Centering HMD using Unreal Engine
 
-Link to the Dropbox file [CenterHMD Unreal](https://www.dropbox.com/scl/fi/rvtv02ig1xc7edp54jxp6/CenterHMDUnreal.zip?rlkey=fb1nfzdzno85skh1s8468pb5a&dl=0)
+Link to the Dropbox file [CenterHMD Unreal](https://www.dropbox.com/scl/fi/awawa33n8fk4bd4w0qkd3/CenterHMDUnreal.zip?rlkey=60xv4w4cw91o3u4k2xv6g1y2d&dl=0)
+
+1. First, download the project.
+2. Then, open the CenterHMD Unreal Engine file.
+3. This will open a map called CenterHMD.
+4. Press `Play VR Preview` to run the game.
+5. The concentric circles will appear in the centre of the display.
+
+
 
 # Colorimetric Characterization using Unreal Engine
 
