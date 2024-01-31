@@ -11,7 +11,6 @@ Link to the Dropbox file [CenterHMD Unreal](https://www.dropbox.com/scl/fi/awawa
 5. The concentric circles will appear in the centre of the display.
 
 
-
 # Colorimetric Characterization using Unreal Engine
 
 Link to the Dropbox file [CalibrationHMD Unreal](https://www.dropbox.com/scl/fi/qfvbflpj6qocbjydsa9gm/CalibrationHMDUnreal.zip?rlkey=un5vkakn6qphdei4wfkq5kf9h&dl=0)
@@ -19,10 +18,12 @@ Link to the Dropbox file [CalibrationHMD Unreal](https://www.dropbox.com/scl/fi/
 1. First, download the project.
 2. Then, open the CalibrationHMDUnreal Unreal Engine file.
 3. This will open a map called MainVR.
-4. Make sure ReferenceTarget object is placed in the middle of the cabin.
+4. Make sure **ReferenceTarget** object is placed in the middle of the cabin.
 5. Drag and place the material (located in the folder `Content/Materials/`) into the Material - Element 0 of the ReferenceTarget object.
 6. You can create new materials to meet the requirements of your experiment.
 7. Press Play VR Preview to run the game.
+
+_Make sure your World Settings, PostProcessVolume, Tonemapper and EyeAdaptation are set identically for both color characterization and the experiment._
 
 # Colorimetric Characterization using Unity
 
