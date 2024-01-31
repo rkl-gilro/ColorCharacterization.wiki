@@ -16,6 +16,14 @@ Link to the Dropbox file [CenterHMD Unreal](https://www.dropbox.com/scl/fi/awawa
 
 Link to the Dropbox file [CalibrationHMD Unreal](https://www.dropbox.com/scl/fi/qfvbflpj6qocbjydsa9gm/CalibrationHMDUnreal.zip?rlkey=un5vkakn6qphdei4wfkq5kf9h&dl=0)
 
+1. First, download the project.
+2. Then, open the CalibrationHMDUnreal Unreal Engine file.
+3. This will open a map called MainVR.
+4. Make sure ReferenceTarget object is placed in the middle of the cabin.
+5. Drag and place the material (located in the folder `Content/Materials/`) into the Material - Element 0 of the ReferenceTarget object.
+6. You can create new materials to meet the requirements of your experiment.
+7. Press Play VR Preview to run the game.
+
 # Colorimetric Characterization using Unity
 
 Link to the Dropbox file [CalibrationHMD Unity](https://www.dropbox.com/scl/fi/or6ry0knx01ywxia09jv0/CalibrationUnity.zip?rlkey=6b6q637bxmuvivoi0lkvex5d0&dl=0)
