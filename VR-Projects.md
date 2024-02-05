@@ -9,6 +9,9 @@ Link to the Dropbox file [CenterHMD Unreal](https://www.dropbox.com/scl/fi/awawa
 3. This will open a map called CenterHMD.
 4. Press `Play VR Preview` to run the game.
 5. The concentric circles will appear in the centre of the display.
+<p align="left" width="80%">
+    <img width="40%" src="https://github.com/rkl-gilro/ColorCharacterization/blob/main/CenterHMD.png">
+</p>
 
 # Colorimetric Characterization using Unreal Engine
 
@@ -23,6 +26,10 @@ Link to the Dropbox file [CalibrationHMD Unreal](https://www.dropbox.com/scl/fi/
 7. Press Play VR Preview to run the game.
 
 _Make sure your World Settings, PostProcessVolume, Tonemapper and EyeAdaptation are set identically for both color characterization and the experiment._
+
+<p float="left">
+  <img src="https://github.com/rkl-gilro/ColorCharacterization/blob/main/calibrationUnreal2.png" width="500" />
+</p>
 
 # Colorimetric Characterization using Unity
 
