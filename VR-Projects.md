@@ -10,7 +10,6 @@ Link to the Dropbox file [CenterHMD Unreal](https://www.dropbox.com/scl/fi/awawa
 4. Press `Play VR Preview` to run the game.
 5. The concentric circles will appear in the centre of the display.
 
-
 # Colorimetric Characterization using Unreal Engine
 
 Link to the Dropbox file [CalibrationHMD Unreal](https://www.dropbox.com/scl/fi/qfvbflpj6qocbjydsa9gm/CalibrationHMDUnreal.zip?rlkey=un5vkakn6qphdei4wfkq5kf9h&dl=0)
